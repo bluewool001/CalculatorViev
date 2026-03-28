@@ -6,8 +6,8 @@
         x:Class="CalculatorViev.MainWindow"
         Title="CalculatorViev">
     <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
-        <TextBlock FontSize="25" Text="100 + 20 - 10"/>
-        <Grid  ColumnDefinitions="100, 100, 100, 100" 
+        <TextBlock Name="Texts" FontSize="25" Text="100 + 20 - 10"/>
+        <Grid Name="Buttons" ColumnDefinitions="100, 100, 100, 100" 
                RowDefinitions="100, 100, 100, 100, 100, 100">
             <Button Grid.Row="0" 
                 Grid.Column="0" 
@@ -230,7 +230,8 @@
                 Content="=" 
                 HorizontalContentAlignment="Center" 
                 VerticalContentAlignment="Center"
-                FontSize="25"/>
+                FontSize="25"
+                Click="Epstein"/>
 
 
         </Grid>
